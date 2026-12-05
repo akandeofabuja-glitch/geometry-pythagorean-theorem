@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pythagorean Theorem: Formula, Proof and Examples</title>
+<meta name="description" content="Learn a² + b² = c² with clear worked examples, Pythagorean triples, two proofs, the converse test and practical uses.">
+<style>
+body{font-family:Georgia,serif;line-height:1.65;color:#222;max-width:760px;margin:0 auto;padding:24px 18px;background:#fff}
+h1{font-size:1.9em;line-height:1.25;margin-bottom:.2em}
+h2{font-size:1.35em;margin-top:1.8em;border-bottom:1px solid #ddd;padding-bottom:.3em}
+h3{font-size:1.12em;margin-top:1.4em}
+.byline{color:#555;font-style:italic;margin-bottom:1.5em}
+a{color:#0b5cad}
+.table-wrap{overflow-x:auto;margin:1em 0}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{border:1px solid #ccc;padding:8px 10px;text-align:left}
+th{background:#f2f2f2}
+code{background:#f2f2f2;padding:1px 5px;border-radius:3px}
+.formula{background:#f7f7f7;border-left:4px solid #0b5cad;padding:12px 16px;margin:1em 0;font-size:1.1em}
+ul,ol{padding-left:1.4em}
+li{margin-bottom:.4em}
+</style>
+</head>
+<body>
+<main>
+<h1>Pythagorean Theorem: Formula, Proof and Examples</h1>
+<p class="byline">By Rory Yakubov</p>
+
+<p>One short piece of arithmetic links the three edges of a corner-shaped triangle, and it turns up again and again whenever a length has to be worked out from two others. In <a href="https://geometryformulas.co.uk/pythagorean-theorem/">the Pythagorean theorem</a>, squaring the two shorter edges and adding those squares gives exactly the square of the longest edge. That single connection lets a learner recover any missing edge, test whether a corner is truly square, and measure straight-line distance across a grid, a room, or a playing field.</p>
+
+<h2>What the Relationship Says</h2>
+<p>Picture a triangle with one square corner, an angle of 90 degrees. Call the two edges that meet at that corner the legs, and call the edge facing it the hypotenuse. The rule connects their lengths through squares: the square built on the hypotenuse covers precisely the same area as the two squares built on the legs added together. Put another way, if the legs measure a and b and the hypotenuse measures c, then a squared plus b squared equals c squared.</p>
+<p>Thinking in areas helps the idea stick. Imagine a square drawn outward from each edge. The two smaller squares, taken together, fill exactly the same amount of space as the large square on the longest edge. Nothing is left over and nothing is missing. That picture also explains why squaring comes first: the rule compares areas, not lengths, and only after the areas have been added does a square root bring the answer back to a length.</p>
+<p>The rule belongs to flat, Euclidean geometry, and it applies only where a 90-degree angle is present. Without that square corner there is no hypotenuse, and the addition of squares no longer holds. Spotting the square corner, often marked with a tiny square in a diagram, is therefore the first move in every question of this kind.</p>
+
+<h2>Naming the Three Sides</h2>
+<p>Letters keep the working tidy. By convention, a and b stand for the two legs, while c stands for the hypotenuse. Which leg is called a and which is called b does not matter, because adding works in either order. What does matter is keeping c reserved for the edge across from the square corner.</p>
+<p>Of the three edges, the one facing the square corner stretches further than either of the other two. That fact gives a quick sense-check at the end of any calculation: an answer for c that comes out shorter than a leg must be wrong, and an answer for a leg that comes out longer than c must be wrong too.</p>
+<p>A few number sets recur so often that they are worth recognising at sight. Legs of 3 and 4 go with a hypotenuse of 5, legs of 5 and 12 go with 13, and legs of 8 and 15 go with 17. Spotting one of these sets can save a whole calculation, and it also gives a fast way to check a longer piece of working.</p>
+
+<h2>The Three Forms of the Formula</h2>
+<p>One rule covers three different questions, depending on which edge is unknown. When both legs are known, their squares are added. When the hypotenuse and one leg are known, the square of the known leg is taken away from the square of the hypotenuse. The table below sets out all three versions side by side.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Known</th><th>Unknown</th><th>Formula</th></tr>
+</thead>
+<tbody>
+<tr><td>Both legs, a and b</td><td>Hypotenuse, c</td><td>c = square root of (a squared + b squared)</td></tr>
+<tr><td>Hypotenuse c and leg b</td><td>Leg a</td><td>a = square root of (c squared &minus; b squared)</td></tr>
+<tr><td>Hypotenuse c and leg a</td><td>Leg b</td><td>b = square root of (c squared &minus; a squared)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Notice the pattern. Finding the longest edge always involves adding, while finding a shorter edge always involves subtracting. Mixing those two operations up is one of the most common slips, so naming the unknown edge before choosing a form is a habit worth building.</p>
+<p class="formula">a&sup2; + b&sup2; = c&sup2;</p>
+
+<h2>Finding the Hypotenuse</h2>
+<p>Working out the longest edge follows three plain moves: square each leg, add the two squares, and take the square root of the total. The same moves work for whole numbers, decimals, and fractions alike.</p>
+<p>Take legs of 3 and 4. Squaring gives 9 and 16, adding gives 25, and the square root of 25 is 5, so the hypotenuse measures 5 units. With legs of 6 and 8 the squares are 36 and 64, their sum is 100, and the square root of 100 is 10, so the hypotenuse measures 10 units. A less tidy pair shows why rounding matters: legs of 5 and 7 give squares of 25 and 49, a sum of 74, and the square root of 74 is about 8.60 units, while the exact answer stays as the square root of 74.</p>
+<p>Decimals need the same care. Legs of 5.25 and 7 give 27.5625 and 49, which add to 76.5625, and the square root of that total is 8.75, since 8.75 multiplied by itself returns 76.5625. Checking a decimal answer by squaring it again is a reliable way to catch a slip with the decimal point.</p>
+<p>Legs are not the only starting point. When one leg and an acute angle are known, sine or cosine can supply the longest edge instead: divide the leg facing the angle by the sine of that angle, or divide the leg beside the angle by the cosine of that angle. A leg of 5 units facing a 30-degree angle, for instance, gives 5 divided by 0.5, which is 10 units, because the sine of 30 degrees is 0.5. The other leg in that same triangle works out at about 8.66 units, from 5 divided by the tangent of 30 degrees. Area can also lead there: a triangle with an area of 24 square units and one leg of 6 units has its other leg equal to 2 times 24 divided by 6, which is 8 units, and then the familiar 6-8-10 pattern gives a hypotenuse of 10 units. For a fuller walkthrough of the longest-edge methods, see <a href="https://geometryformulas.co.uk/how-to-find-the-hypotenuse/">https://geometryformulas.co.uk/how-to-find-the-hypotenuse/</a></p>
+<p>Two special shapes shorten the work further. In a triangle with two equal legs, where each leg measures s, the longest edge equals s times the square root of 2. A leg of 7 units therefore gives 7 times 1.41421, which is 9.89947, rounded to 9.90 units. In a 30-60-90 triangle, the longest edge is simply twice the shortest leg, so a short leg of 4 units gives a hypotenuse of 8 units.</p>
+
+<h2>Finding a Missing Leg</h2>
+<p>When the longest edge and one shorter edge are known, the missing leg comes from subtraction rather than addition. Square the hypotenuse, square the known leg, take the smaller square away from the larger one, and take the square root of what remains.</p>
+<p>With a hypotenuse of 13 and a known leg of 5, the squares are 169 and 25. Subtracting gives 144, and the square root of 144 is 12, so the missing leg measures 12 units. The numbers 5, 12, and 13 form one of the familiar sets mentioned earlier, which is a useful cross-check.</p>
+<p>A ladder against a wall shows the same idea in a practical setting. A ladder 10 feet long stands with its foot 6 feet out from the wall, so the ladder, the wall, and the ground make a corner-shaped triangle with the ladder as its longest edge. Squaring gives 100 and 36, subtracting gives 64, and the square root of 64 is 8, so the ladder reaches 8 feet up the wall. The subtraction step is the giveaway here: because the hypotenuse is already known, the unknown edge must be shorter than it, and only subtraction can produce that.</p>
+
+<h2>Pythagorean Triples Worth Knowing</h2>
+<p>Some sets of three whole numbers fit the rule exactly, with no rounding and no square roots left over. They are called Pythagorean triples, and five of them appear regularly in school work and in practical measuring.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Leg a</th><th>Leg b</th><th>Hypotenuse c</th><th>Check</th></tr>
+</thead>
+<tbody>
+<tr><td>3</td><td>4</td><td>5</td><td>9 + 16 = 25</td></tr>
+<tr><td>5</td><td>12</td><td>13</td><td>25 + 144 = 169</td></tr>
+<tr><td>8</td><td>15</td><td>17</td><td>64 + 225 = 289</td></tr>
+<tr><td>7</td><td>24</td><td>25</td><td>49 + 576 = 625</td></tr>
+<tr><td>20</td><td>21</td><td>29</td><td>400 + 441 = 841</td></tr>
+</tbody>
+</table>
+</div>
+<p>Scaling a triple by a whole number gives another triple. Doubling 3, 4, and 5 gives 6, 8, and 10, and the check still works: 36 plus 64 equals 100. That scaling trick is handy without a calculator, because recognising a doubled or tripled pattern can replace a square root entirely.</p>
+<p>Builders have used the smallest triple for a long time to test a corner. Marking 3 feet along one wall and 4 feet along the other, then measuring between the marks, should give exactly 5 feet when the corner is square. If the gap is longer or shorter, the corner is off, and the walls need adjusting before any further work goes ahead.</p>
+
+<h2>Why the Rule Holds: Two Proofs</h2>
+<p>A formula that is merely memorised is easy to forget and easy to misuse. Two short arguments show why the addition of squares must hold, and both rest on area. Elisha Loomis gathered 370 published proofs in a book called The Pythagorean Proposition, issued in 1940, a count that shows how many different routes lead to the same result. The two outlined here need only a few moves each.</p>
+<h3>The Rearranged Squares</h3>
+<p>Start with a large square whose edge measures a plus b, and place four copies of the corner-shaped triangle inside it in two different arrangements. In the first arrangement the triangles sit in the corners with their longest edges facing inward, leaving a tilted square in the middle whose area is c squared. In the second arrangement the triangles are paired into two rectangles, each a by b, leaving two gaps that are squares of area a squared and b squared. The outer square and the four triangles are unchanged between the two arrangements, so the gaps left behind must cover the same area, which means c squared equals a squared plus b squared.</p>
+<h3>Similar Triangles and the Altitude</h3>
+<p>Draw a line from the square corner straight down to the longest edge, meeting it at a right angle. That altitude cuts the hypotenuse into two pieces, call them x and y, with x plus y equal to c, and it divides the original triangle into two smaller corner-shaped triangles. Each smaller triangle has the same shape as the original, only scaled down.</p>
+<p>Matching corresponding edges in those similar shapes gives two equations: b squared equals c times x, and a squared equals c times y. Adding them gives a squared plus b squared equals c times x plus c times y, and since x plus y is c, the right-hand side becomes c squared. The same altitude also gives a useful extra result: its length equals a times b divided by c. In a 3-4-5 triangle that is 3 times 4 divided by 5, which is 12 divided by 5, or 2.4 units.</p>
+
+<h2>Running the Rule Backwards: The Converse</h2>
+<p>The rule can also be read in reverse to test whether a triangle has a square corner at all. Take the longest edge as c and check whether a squared plus b squared equals c squared. If the two sides match, the triangle has a right angle. Euclid set this reverse statement out as Book 1, Proposition 48 of the Elements, while the forward statement appears as Proposition 47 in the same book.</p>
+<p>The same comparison sorts any triangle into three kinds. When c squared equals a squared plus b squared, the triangle is right-angled. When c squared is smaller than a squared plus b squared, the triangle is acute, with all its angles below 90 degrees. When c squared is larger than a squared plus b squared, the triangle is obtuse, with one angle above 90 degrees.</p>
+<p>Two checks make the sorting concrete. Sides of 9, 12, and 15 give 81 plus 144, which is 225, and 15 squared is also 225, so the triangle is right-angled. Sides of 2, 3, and 4 give 4 plus 9, which is 13, while 4 squared is 16, and since 16 is larger than 13, that triangle is obtuse. The test needs no angle measurement at all, only the three lengths.</p>
+
+<h2>Distance on a Grid, and Inside a Box</h2>
+<p>On a coordinate grid the rule becomes the distance formula. The sideways gap between two points acts as one leg, the up-and-down gap acts as the other leg, and the straight distance between the points acts as the hypotenuse. The formula is d equals the square root of (x2 minus x1) squared plus (y2 minus y1) squared.</p>
+<p>Points at (1, 2) and (4, 6) sit 3 units apart sideways and 4 units apart vertically. Squaring gives 9 and 16, adding gives 25, and the square root of 25 is 5, so the points are 5 units apart. Every straight distance on a flat grid works the same way, whatever the coordinates.</p>
+<p>The idea extends into three dimensions by applying the rule twice: once across the flat base, and once more with the vertical gap as a leg. A box measuring 3 by 4 by 12 has a space diagonal found from the square root of 9 plus 16 plus 144, which is the square root of 169, or 13 units. That diagonal runs from one corner of the box to the opposite corner through the inside, a length that is awkward to measure directly but simple to calculate.</p>
+
+<h2>Four Everyday Uses</h2>
+<p>The rule hides inside practical jobs where no triangle is drawn on paper. Construction comes first: the 3-4-5 check described above lets builders confirm a square corner with a tape measure and two marks. Navigation comes next: a drone that flies 60 metres east and then 80 metres north sits 100 metres from home in a straight line, because 60 squared plus 80 squared is 3600 plus 6400, which is 10000, and the square root of 10000 is 100.</p>
+<p>Screen sizes use the subtraction form. A television advertised at 50 inches diagonally, with a height of 24 inches, has a width found from the square root of 2500 minus 576, which is the square root of 1924, about 43.86 inches. Sport supplies another diagonal: a baseball diamond is a square with sides of 90 feet, and the distance from home plate to second base is the square root of 8100 plus 8100, which is the square root of 16200, about 127.28 feet. In each case the hidden triangle is the same shape, only the labels change.</p>
+
+<h2>Four Mistakes to Avoid</h2>
+<p>Most wrong answers in this topic come from a small set of slips, and each one has a plain fix. Adding the lengths themselves instead of their squares is the first: square each edge before anything is added or subtracted. Forgetting the final square root is the second: the sum or difference of squares is c squared or a squared, not the length itself, so the square root must be taken last, and only the positive root is wanted for a length.</p>
+<p>Using the rule on a triangle with no square corner is the third slip. The addition of squares holds only where a 90-degree angle is present, so checking for that angle comes before any substitution. Picking the wrong edge as the hypotenuse is the fourth: the longest edge sits across from the square corner, so labelling c correctly before substituting saves a calculation that is set up backwards from the start.</p>
+<p>A final check closes every question. The hypotenuse should come out longer than either leg, a missing leg should come out shorter than the hypotenuse, and squaring the answer should return the number that was under the square root. When those three checks pass, the working is very likely sound.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What does the theorem state?</h3>
+<p>It states that a squared plus b squared equals c squared in a triangle with a square corner, where c is the edge across from that corner.</p>
+<h3>How is the hypotenuse found?</h3>
+<p>Use c equals the square root of (a squared plus b squared), where a and b are the legs.</p>
+<h3>How is a missing leg found?</h3>
+<p>Use a equals the square root of (c squared minus b squared), where c is the hypotenuse and b is the known leg.</p>
+<h3>What is a Pythagorean triple?</h3>
+<p>It is a set of three whole numbers that fits a squared plus b squared equals c squared, such as 3, 4, and 5.</p>
+<h3>Does the rule work for every triangle?</h3>
+<p>No, it works only for triangles with a square corner, and the converse tests whether a triangle has one.</p>
+<h3>What is the distance formula?</h3>
+<p>It is d equals the square root of (x2 minus x1) squared plus (y2 minus y1) squared, and it is the same rule applied on a grid.</p>
+
+<h2>Why This One Formula Matters</h2>
+<p>A single addition of squares ties together lengths, areas, and distances. Its three forms recover any missing edge, its two proofs show the reasoning behind it, and its converse sorts triangles without measuring an angle. From the distance between two points on a grid to the diagonal through a box, from a ladder against a wall to a corner checked with a tape measure, the same pattern keeps appearing. Learning to recognise the hidden square corner, to label the longest edge correctly, and to check the answer by squaring it again turns a memorised formula into a tool that can be trusted on sight.</p>
+
+<h2>More guides</h2>
+<p>More from Geometry Formulas: our formula guides on Netlify and Read the Docs.</p>
+</main>
+</body>
+</html>
